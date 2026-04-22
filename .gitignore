@@ -1,0 +1,8 @@
+.agents/
+.codex-plugins/
+
+Thumbs.db
+.DS_Store
+
+local-site/temp-pdf-previews/
+local-site/server*.log
