@@ -1,0 +1,462 @@
+{
+  "activeProjects": [
+    {
+      "id": "asi-the-art-of-doner",
+      "title": "ASI / The Art of Doner",
+      "sourceFolder": "ASI - The Art of Doner",
+      "cover": "assets/images/portfolio-active/asi-the-art-of-doner/cover.png",
+      "hero": "assets/images/portfolio-active/asi-the-art-of-doner/hero.png",
+      "galleryCount": 5
+    },
+    {
+      "id": "mee-time",
+      "title": "Mee-Time",
+      "sourceFolder": "Mee-Time",
+      "cover": "assets/images/portfolio-active/mee-time/cover.png",
+      "hero": "assets/images/portfolio-active/mee-time/hero.png",
+      "galleryCount": 7
+    },
+    {
+      "id": "pink-cake",
+      "title": "Pink Cake",
+      "sourceFolder": "Pink House",
+      "cover": "assets/images/portfolio-active/pink-cake/cover.png",
+      "hero": "assets/images/portfolio-active/pink-cake/hero.png",
+      "galleryCount": 6
+    },
+    {
+      "id": "super-fried-chicken",
+      "title": "Super Fried Chicken",
+      "sourceFolder": "Super Fried Chicken",
+      "cover": "assets/images/portfolio-active/super-fried-chicken/cover.png",
+      "hero": "assets/images/portfolio-active/super-fried-chicken/hero.png",
+      "galleryCount": 5
+    },
+    {
+      "id": "bufe-104",
+      "title": "BÜFE 104",
+      "sourceFolder": "BÜFE 104",
+      "cover": "assets/images/portfolio-active/bufe-104/cover.png",
+      "hero": "assets/images/portfolio-active/bufe-104/hero.png",
+      "galleryCount": 4
+    },
+    {
+      "id": "pd204",
+      "title": "PD204",
+      "sourceFolder": "PD204",
+      "cover": "assets/images/portfolio-active/pd204/cover.png",
+      "hero": "assets/images/portfolio-active/pd204/hero.png",
+      "galleryCount": 2
+    },
+    {
+      "id": "hacoona-burger",
+      "title": "Hacoona Burger",
+      "sourceFolder": "Hacoona Burger",
+      "cover": "assets/images/portfolio-active/hacoona-burger/cover.png",
+      "hero": "assets/images/portfolio-active/hacoona-burger/hero.png",
+      "galleryCount": 6
+    },
+    {
+      "id": "zerosix-coffee-roastery",
+      "title": "ZeroSix Coffee & Roastery",
+      "sourceFolder": "ZeroSix Coffee & Roastery",
+      "cover": "assets/images/portfolio-active/zerosix-coffee-roastery/cover.png",
+      "hero": "assets/images/portfolio-active/zerosix-coffee-roastery/hero.png",
+      "galleryCount": 13
+    },
+    {
+      "id": "yeah-chicken",
+      "title": "Yeah!! Chicken",
+      "sourceFolder": "Yeah!! Chicken",
+      "cover": "assets/images/portfolio-active/yeah-chicken/cover.png",
+      "hero": "assets/images/portfolio-active/yeah-chicken/hero.png",
+      "galleryCount": 2
+    },
+    {
+      "id": "roma-brassiere",
+      "title": "Roma Brassiere",
+      "sourceFolder": "Roma Brassiere",
+      "cover": "assets/images/portfolio-active/roma-brassiere/cover.png",
+      "hero": "assets/images/portfolio-active/roma-brassiere/hero.png",
+      "galleryCount": 3
+    },
+    {
+      "id": "velvet-lounge",
+      "title": "Velvet Lounge",
+      "sourceFolder": "Velvet Lounge",
+      "cover": "assets/images/portfolio-active/velvet-lounge/cover.png",
+      "hero": "assets/images/portfolio-active/velvet-lounge/hero.png",
+      "galleryCount": 3
+    },
+    {
+      "id": "play-diner",
+      "title": "Play Diner",
+      "sourceFolder": "Play Diner",
+      "cover": "assets/images/portfolio-active/play-diner/cover.png",
+      "hero": "assets/images/portfolio-active/play-diner/hero.png",
+      "galleryCount": 2
+    },
+    {
+      "id": "tea-house",
+      "title": "Tea House",
+      "sourceFolder": "Tea House",
+      "cover": "assets/images/portfolio-active/tea-house/cover.png",
+      "hero": "assets/images/portfolio-active/tea-house/hero.png",
+      "galleryCount": 5
+    },
+    {
+      "id": "wave-brew-bar",
+      "title": "Wave Brew Bar",
+      "sourceFolder": "Wave Brew Bar",
+      "cover": "assets/images/portfolio-active/wave-brew-bar/cover.png",
+      "hero": "assets/images/portfolio-active/wave-brew-bar/hero.png",
+      "galleryCount": 7
+    },
+    {
+      "id": "vibrant-grill",
+      "title": "Vibrant Grill",
+      "sourceFolder": "Vibrant Grill",
+      "cover": "assets/images/portfolio-active/vibrant-grill/cover.png",
+      "hero": "assets/images/portfolio-active/vibrant-grill/hero.png",
+      "galleryCount": 7
+    },
+    {
+      "id": "burger-restaurant",
+      "title": "Burger Restaurant",
+      "sourceFolder": "Burger Restaurant",
+      "cover": "assets/images/portfolio-active/burger-restaurant/cover.jpeg",
+      "hero": "assets/videos/burger-hero.mp4",
+      "galleryCount": 6
+    },
+    {
+      "id": "country-house",
+      "title": "Country House",
+      "sourceFolder": "Summer Retreat",
+      "cover": "assets/images/portfolio-active/country-house/cover.png",
+      "hero": "assets/videos/home-hero.mp4",
+      "galleryCount": 3
+    },
+    {
+      "id": "nevizade-ocakbasi",
+      "title": "Nevizade Ocakbasi",
+      "sourceFolder": "Nevizade Ocakbasi",
+      "cover": "assets/images/portfolio-active/nevizade-ocakbasi/cover.png",
+      "hero": "assets/videos/nevizade-hero.mp4",
+      "galleryCount": 4
+    },
+    {
+      "id": "office",
+      "title": "Office",
+      "sourceFolder": "Office",
+      "cover": "assets/images/portfolio-active/office/cover.png",
+      "hero": "assets/images/portfolio-active/office/hero.png",
+      "galleryCount": 5
+    }
+  ],
+  "extraFiles": [
+    {
+      "source": "Acarkent/Bedroom/1_Photo - 1.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom/1_Photo - 1.png"
+    },
+    {
+      "source": "Acarkent/Bedroom/1_Photo - 2.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom/1_Photo - 2.png"
+    },
+    {
+      "source": "Acarkent/Bedroom/1_Photo - 3.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom/1_Photo - 3.png"
+    },
+    {
+      "source": "Acarkent/Bedroom/1_Photo - 4.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom/1_Photo - 4.png"
+    },
+    {
+      "source": "Acarkent/Bedroom/1_Photo - 5.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom/1_Photo - 5.png"
+    },
+    {
+      "source": "Acarkent/Bedroom/1_Photo - 6.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom/1_Photo - 6.png"
+    },
+    {
+      "source": "Acarkent/Bedroom 2/1_1 - Photo.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom 2/1_1 - Photo.png"
+    },
+    {
+      "source": "Acarkent/Bedroom 2/1_2 - Photo.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom 2/1_2 - Photo.png"
+    },
+    {
+      "source": "Acarkent/Bedroom 2/1_4 - Photo.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom 2/1_4 - Photo.png"
+    },
+    {
+      "source": "Acarkent/Bedroom 2/1_8 - Photo.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Bedroom 2/1_8 - Photo.png"
+    },
+    {
+      "source": "Acarkent/Facade/2_1 - Photo.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Facade/2_1 - Photo.png"
+    },
+    {
+      "source": "Acarkent/Facade/2_2 - Photo.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Facade/2_2 - Photo.png"
+    },
+    {
+      "source": "Acarkent/Facade/2_4 - Photo.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Facade/2_4 - Photo.png"
+    },
+    {
+      "source": "Acarkent/Facade/89.mp4",
+      "dest": "assets/videos/portfolio-extra/Acarkent/Facade/89.mp4"
+    },
+    {
+      "source": "Acarkent/Facade/A.PNG",
+      "dest": "assets/images/portfolio-extra/Acarkent/Facade/A.PNG"
+    },
+    {
+      "source": "Acarkent/Lounge/1_Photo - 1.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Lounge/1_Photo - 1.png"
+    },
+    {
+      "source": "Acarkent/Lounge/1_Photo - 2.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Lounge/1_Photo - 2.png"
+    },
+    {
+      "source": "Acarkent/Lounge/1_Photo - 4.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Lounge/1_Photo - 4.png"
+    },
+    {
+      "source": "Acarkent/Lounge/1_Photo - 5.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Lounge/1_Photo - 5.png"
+    },
+    {
+      "source": "Acarkent/Lounge/1_Photo - 6.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/Lounge/1_Photo - 6.png"
+    },
+    {
+      "source": "Acarkent/salon/1_Photo - 1-1.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/salon/1_Photo - 1-1.png"
+    },
+    {
+      "source": "Acarkent/salon/1_Photo - 1.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/salon/1_Photo - 1.png"
+    },
+    {
+      "source": "Acarkent/salon/1_Photo - 10.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/salon/1_Photo - 10.png"
+    },
+    {
+      "source": "Acarkent/salon/1_Photo - 4.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/salon/1_Photo - 4.png"
+    },
+    {
+      "source": "Acarkent/salon/1_Photo - 5.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/salon/1_Photo - 5.png"
+    },
+    {
+      "source": "Acarkent/salon/1_Photo - 6.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/salon/1_Photo - 6.png"
+    },
+    {
+      "source": "Acarkent/salon/1_Photo - 7.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/salon/1_Photo - 7.png"
+    },
+    {
+      "source": "Acarkent/salon/1_Photo - 9.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/salon/1_Photo - 9.png"
+    },
+    {
+      "source": "Acarkent/salon/Group 1.png",
+      "dest": "assets/images/portfolio-extra/Acarkent/salon/Group 1.png"
+    },
+    {
+      "source": "Acarkent Villa/01-cover-a.png",
+      "dest": "assets/images/portfolio-extra/Acarkent Villa/01-cover-a.png"
+    },
+    {
+      "source": "Acarkent Villa/02-gallery-01-mok3hzbd-z-image-upscaled_00170_.png",
+      "dest": "assets/images/portfolio-extra/Acarkent Villa/02-gallery-01-mok3hzbd-z-image-upscaled_00170_.png"
+    },
+    {
+      "source": "Acarkent Villa/03-gallery-02-mojyi1es-z-image-upscaled_00166_.png",
+      "dest": "assets/images/portfolio-extra/Acarkent Villa/03-gallery-02-mojyi1es-z-image-upscaled_00166_.png"
+    },
+    {
+      "source": "Acarkent Villa/04-gallery-03-mok3x3wu-z-image-upscaled_100168_.png",
+      "dest": "assets/images/portfolio-extra/Acarkent Villa/04-gallery-03-mok3x3wu-z-image-upscaled_100168_.png"
+    },
+    {
+      "source": "Acarkent Villa/05-gallery-04-mojyi5tu-z-image-upscaled_00167_.png",
+      "dest": "assets/images/portfolio-extra/Acarkent Villa/05-gallery-04-mojyi5tu-z-image-upscaled_00167_.png"
+    },
+    {
+      "source": "Acarkent Villa/06-gallery-05-mojyidc3-z-image-upscaled_00171_.png",
+      "dest": "assets/images/portfolio-extra/Acarkent Villa/06-gallery-05-mojyidc3-z-image-upscaled_00171_.png"
+    },
+    {
+      "source": "Burger Planet/01-cover-burger-cover.jpg",
+      "dest": "assets/images/portfolio-extra/Burger Planet/01-cover-burger-cover.jpg"
+    },
+    {
+      "source": "Burger Planet/02-gallery-01-burger-gallery-01.png",
+      "dest": "assets/images/portfolio-extra/Burger Planet/02-gallery-01-burger-gallery-01.png"
+    },
+    {
+      "source": "Burger Planet/03-gallery-02-burger-gallery-02.png",
+      "dest": "assets/images/portfolio-extra/Burger Planet/03-gallery-02-burger-gallery-02.png"
+    },
+    {
+      "source": "Burger Planet/04-gallery-03-burger-gallery-03.png",
+      "dest": "assets/images/portfolio-extra/Burger Planet/04-gallery-03-burger-gallery-03.png"
+    },
+    {
+      "source": "Burger Planet/05-gallery-04-burger-gallery-04.jpg",
+      "dest": "assets/images/portfolio-extra/Burger Planet/05-gallery-04-burger-gallery-04.jpg"
+    },
+    {
+      "source": "Etiler Residence/01-cover-moj0rz5z-z-image-upscaled_00159_.png",
+      "dest": "assets/images/portfolio-extra/Etiler Residence/01-cover-moj0rz5z-z-image-upscaled_00159_.png"
+    },
+    {
+      "source": "Etiler Residence/02-hero-mojyn56a-z-image-upscaled_00165_.png",
+      "dest": "assets/images/portfolio-extra/Etiler Residence/02-hero-mojyn56a-z-image-upscaled_00165_.png"
+    },
+    {
+      "source": "Etiler Residence/03-gallery-01-mojyn7s9-z-image-upscaled_00164_.png",
+      "dest": "assets/images/portfolio-extra/Etiler Residence/03-gallery-01-mojyn7s9-z-image-upscaled_00164_.png"
+    },
+    {
+      "source": "Etiler Residence/04-gallery-02-mojyn9cg-z-image-upscaled_00162_.png",
+      "dest": "assets/images/portfolio-extra/Etiler Residence/04-gallery-02-mojyn9cg-z-image-upscaled_00162_.png"
+    },
+    {
+      "source": "Etiler Residence/05-gallery-03-mojyndxy-z-image-upscaled_00160_.png",
+      "dest": "assets/images/portfolio-extra/Etiler Residence/05-gallery-03-mojyndxy-z-image-upscaled_00160_.png"
+    },
+    {
+      "source": "Etiler Residence/06-gallery-04-mojyoltg-chatgpt-image-29-nis-2026-13_53_46.png",
+      "dest": "assets/images/portfolio-extra/Etiler Residence/06-gallery-04-mojyoltg-chatgpt-image-29-nis-2026-13_53_46.png"
+    },
+    {
+      "source": "Etiler Residence/07-gallery-05-mojync1m-z-image-upscaled_00161_.png",
+      "dest": "assets/images/portfolio-extra/Etiler Residence/07-gallery-05-mojync1m-z-image-upscaled_00161_.png"
+    },
+    {
+      "source": "Mini House/ChatGPT Image 5 Mar 2026 10_43_40.png",
+      "dest": "assets/images/portfolio-extra/Mini House/ChatGPT Image 5 Mar 2026 10_43_40.png"
+    },
+    {
+      "source": "Mini House/ChatGPT Image 5 Mar 2026 10_50_16.png",
+      "dest": "assets/images/portfolio-extra/Mini House/ChatGPT Image 5 Mar 2026 10_50_16.png"
+    },
+    {
+      "source": "Mini House/ChatGPT Image 5 Mar 2026 10_53_44.png",
+      "dest": "assets/images/portfolio-extra/Mini House/ChatGPT Image 5 Mar 2026 10_53_44.png"
+    },
+    {
+      "source": "Stonewood Summer House/01-cover-stonewood-summer-house-01.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/01-cover-stonewood-summer-house-01.png"
+    },
+    {
+      "source": "Stonewood Summer House/02-hero-stonewood-summer-house-04.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/02-hero-stonewood-summer-house-04.png"
+    },
+    {
+      "source": "Stonewood Summer House/03-gallery-01-stonewood-summer-house-02.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/03-gallery-01-stonewood-summer-house-02.png"
+    },
+    {
+      "source": "Stonewood Summer House/04-gallery-02-stonewood-summer-house-03.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/04-gallery-02-stonewood-summer-house-03.png"
+    },
+    {
+      "source": "Stonewood Summer House/05-gallery-04-stonewood-summer-house-06.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/05-gallery-04-stonewood-summer-house-06.png"
+    },
+    {
+      "source": "Stonewood Summer House/06-gallery-05-stonewood-summer-house-07.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/06-gallery-05-stonewood-summer-house-07.png"
+    },
+    {
+      "source": "Stonewood Summer House/07-gallery-06-stonewood-summer-house-08.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/07-gallery-06-stonewood-summer-house-08.png"
+    },
+    {
+      "source": "Stonewood Summer House/08-gallery-07-stonewood-summer-house-09.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/08-gallery-07-stonewood-summer-house-09.png"
+    },
+    {
+      "source": "Stonewood Summer House/09-gallery-08-stonewood-summer-house-10.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/09-gallery-08-stonewood-summer-house-10.png"
+    },
+    {
+      "source": "Stonewood Summer House/10-gallery-09-stonewood-summer-house-11.png",
+      "dest": "assets/images/portfolio-extra/Stonewood Summer House/10-gallery-09-stonewood-summer-house-11.png"
+    },
+    {
+      "source": "Summer House/a (1).png",
+      "dest": "assets/images/portfolio-extra/Summer House/a (1).png"
+    },
+    {
+      "source": "Summer House/a (2).png",
+      "dest": "assets/images/portfolio-extra/Summer House/a (2).png"
+    },
+    {
+      "source": "Summer House/a (3).png",
+      "dest": "assets/images/portfolio-extra/Summer House/a (3).png"
+    },
+    {
+      "source": "Summer House/a (4).png",
+      "dest": "assets/images/portfolio-extra/Summer House/a (4).png"
+    },
+    {
+      "source": "Summer House/a (5).png",
+      "dest": "assets/images/portfolio-extra/Summer House/a (5).png"
+    },
+    {
+      "source": "Summer House/b (1).png",
+      "dest": "assets/images/portfolio-extra/Summer House/b (1).png"
+    },
+    {
+      "source": "Summer House/b (2).png",
+      "dest": "assets/images/portfolio-extra/Summer House/b (2).png"
+    },
+    {
+      "source": "Summer House/b (3).png",
+      "dest": "assets/images/portfolio-extra/Summer House/b (3).png"
+    },
+    {
+      "source": "Summer House/b (4).png",
+      "dest": "assets/images/portfolio-extra/Summer House/b (4).png"
+    },
+    {
+      "source": "Summer House/b (5).png",
+      "dest": "assets/images/portfolio-extra/Summer House/b (5).png"
+    },
+    {
+      "source": "Summer House/b (6).png",
+      "dest": "assets/images/portfolio-extra/Summer House/b (6).png"
+    },
+    {
+      "source": "Summer House/same-house-overview.png",
+      "dest": "assets/images/portfolio-extra/Summer House/same-house-overview.png"
+    },
+    {
+      "source": "WhatsApp Unknown 2026-03-06 at 22.41.42/WhatsApp Image 2026-03-06 at 22.07.05 (10).jpeg",
+      "dest": "assets/images/portfolio-extra/WhatsApp Unknown 2026-03-06 at 22.41.42/WhatsApp Image 2026-03-06 at 22.07.05 (10).jpeg"
+    },
+    {
+      "source": "WhatsApp Unknown 2026-03-06 at 22.41.42/WhatsApp Image 2026-03-06 at 22.07.05 (8).jpeg",
+      "dest": "assets/images/portfolio-extra/WhatsApp Unknown 2026-03-06 at 22.41.42/WhatsApp Image 2026-03-06 at 22.07.05 (8).jpeg"
+    },
+    {
+      "source": "WhatsApp Unknown 2026-03-06 at 22.41.42/WhatsApp Image 2026-03-06 at 22.07.05 (9).jpeg",
+      "dest": "assets/images/portfolio-extra/WhatsApp Unknown 2026-03-06 at 22.41.42/WhatsApp Image 2026-03-06 at 22.07.05 (9).jpeg"
+    },
+    {
+      "source": "WhatsApp Unknown 2026-03-06 at 22.41.42/WhatsApp Image 2026-03-06 at 22.07.05.jpeg",
+      "dest": "assets/images/portfolio-extra/WhatsApp Unknown 2026-03-06 at 22.41.42/WhatsApp Image 2026-03-06 at 22.07.05.jpeg"
+    }
+  ]
+}

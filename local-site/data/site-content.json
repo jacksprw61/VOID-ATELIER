@@ -186,29 +186,29 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/asi-the-art-of-doner-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/asi-the-art-of-doner/gallery-01.png",
           "alt": "ASI / The Art of Doner gallery image"
         },
         {
-          "src": "assets/images/asi-the-art-of-doner-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/asi-the-art-of-doner/gallery-02.png",
           "alt": "ASI / The Art of Doner gallery image"
         },
         {
-          "src": "assets/images/asi-the-art-of-doner-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/asi-the-art-of-doner/gallery-03.png",
           "alt": "ASI / The Art of Doner gallery image"
         },
         {
-          "src": "assets/images/asi-the-art-of-doner-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/asi-the-art-of-doner/gallery-04.png",
           "alt": "ASI / The Art of Doner gallery image"
         },
         {
-          "src": "assets/images/asi-the-art-of-doner-gallery-05.jpeg",
+          "src": "assets/images/portfolio-active/asi-the-art-of-doner/gallery-05.png",
           "alt": "ASI / The Art of Doner gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/asi-the-art-of-doner-cover.jpeg",
+        "src": "assets/images/portfolio-active/asi-the-art-of-doner/hero.png",
         "poster": "",
         "loop": false
       },
@@ -220,7 +220,7 @@
       "location": "Istanbul",
       "year": "2025",
       "type": "Hospitality",
-      "coverImage": "assets/images/asi-the-art-of-doner-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/asi-the-art-of-doner/cover.png",
       "coverAlt": "ASI The Art of Doner interior",
       "lead": "Doner Restaurant Interior",
       "description": "A contemporary doner restaurant organized around material warmth, clear counter visibility, and a confident urban identity. Timber tones, graphic lighting, and crisp seating bands balance everyday speed with a more composed dine-in experience."
@@ -240,45 +240,37 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/mee-time-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/mee-time/gallery-01.png",
           "alt": "Mee-Time gallery image"
         },
         {
-          "src": "assets/images/mee-time-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/mee-time/gallery-02.png",
           "alt": "Mee-Time gallery image"
         },
         {
-          "src": "assets/images/mee-time-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/mee-time/gallery-03.png",
           "alt": "Mee-Time gallery image"
         },
         {
-          "src": "assets/images/mee-time-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/mee-time/gallery-04.png",
           "alt": "Mee-Time gallery image"
         },
         {
-          "src": "assets/images/mee-time-gallery-05.jpeg",
+          "src": "assets/images/portfolio-active/mee-time/gallery-05.png",
           "alt": "Mee-Time gallery image"
         },
         {
-          "src": "assets/images/mee-time-gallery-06.jpeg",
+          "src": "assets/images/portfolio-active/mee-time/gallery-06.png",
           "alt": "Mee-Time gallery image"
         },
         {
-          "src": "assets/images/mee-time-gallery-07.jpeg",
-          "alt": "Mee-Time gallery image"
-        },
-        {
-          "src": "assets/images/mee-time-gallery-08.jpeg",
-          "alt": "Mee-Time gallery image"
-        },
-        {
-          "src": "assets/images/mee-time-gallery-09.jpeg",
+          "src": "assets/images/portfolio-active/mee-time/gallery-07.png",
           "alt": "Mee-Time gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/mee-time-cover.jpeg",
+        "src": "assets/images/portfolio-active/mee-time/hero.png",
         "poster": "",
         "loop": false
       },
@@ -290,7 +282,7 @@
       "location": "Ankara",
       "year": "2024",
       "type": "Hospitality",
-      "coverImage": "assets/images/mee-time-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/mee-time/cover.png",
       "coverAlt": "Mee-Time interior",
       "lead": "Restaurant Interior",
       "description": "A playful restaurant interior built around mint, lilac, and ice-blue chromatics. Curved terrazzo seating, translucent furniture, and suspended acrylic cubes turn the room into a soft, luminous landscape where service, waiting, and dining unfold as one continuous sequence."
@@ -310,33 +302,33 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/pink-cake-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/pink-cake/gallery-01.png",
           "alt": "Pink Cake gallery image"
         },
         {
-          "src": "assets/images/pink-cake-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/pink-cake/gallery-02.png",
           "alt": "Pink Cake gallery image"
         },
         {
-          "src": "assets/images/pink-cake-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/pink-cake/gallery-03.png",
           "alt": "Pink Cake gallery image"
         },
         {
-          "src": "assets/images/pink-cake-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/pink-cake/gallery-04.png",
           "alt": "Pink Cake gallery image"
         },
         {
-          "src": "assets/images/pink-cake-gallery-05.jpeg",
+          "src": "assets/images/portfolio-active/pink-cake/gallery-05.png",
           "alt": "Pink Cake gallery image"
         },
         {
-          "src": "assets/images/pink-cake-gallery-06.jpeg",
+          "src": "assets/images/portfolio-active/pink-cake/gallery-06.png",
           "alt": "Pink Cake gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/pink-cake-cover.jpeg",
+        "src": "assets/images/portfolio-active/pink-cake/hero.png",
         "poster": "",
         "loop": false
       },
@@ -348,7 +340,7 @@
       "location": "Istanbul",
       "year": "2024",
       "type": "Retail",
-      "coverImage": "assets/images/pink-cake-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/pink-cake/cover.png",
       "coverAlt": "Pink Cake dessert boutique interior",
       "lead": "Dessert Boutique",
       "description": "A monochrome dessert salon where display, packaging, and interior architecture are fused into one immersive retail scene. Fluted plinths, terrazzo counters, and softly arched wall recesses create a refined brand world without losing the playful quality of a celebratory cake shop."
@@ -367,29 +359,29 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/super-fried-chicken-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/super-fried-chicken/gallery-01.png",
           "alt": "Super Fried Chicken gallery image"
         },
         {
-          "src": "assets/images/super-fried-chicken-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/super-fried-chicken/gallery-02.png",
           "alt": "Super Fried Chicken gallery image"
         },
         {
-          "src": "assets/images/super-fried-chicken-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/super-fried-chicken/gallery-03.png",
           "alt": "Super Fried Chicken gallery image"
         },
         {
-          "src": "assets/images/super-fried-chicken-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/super-fried-chicken/gallery-04.png",
           "alt": "Super Fried Chicken gallery image"
         },
         {
-          "src": "assets/images/super-fried-chicken-gallery-05.jpeg",
+          "src": "assets/images/portfolio-active/super-fried-chicken/gallery-05.png",
           "alt": "Super Fried Chicken gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/super-fried-chicken-cover.jpeg",
+        "src": "assets/images/portfolio-active/super-fried-chicken/hero.png",
         "poster": "",
         "loop": false
       },
@@ -401,7 +393,7 @@
       "location": "Ankara",
       "year": "2025",
       "type": "Hospitality",
-      "coverImage": "assets/images/super-fried-chicken-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/super-fried-chicken/cover.png",
       "coverAlt": "Super Fried Chicken fast-casual interior",
       "lead": "Fast-Casual Restaurant Interior",
       "description": "A bold quick-service interior that leans into high-contrast branding, direct kitchen visibility, and compact seating rhythm. Saturated graphics, illuminated signage, and durable finishes turn a small footprint into a recognizable street-facing food destination."
@@ -421,25 +413,25 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/bufe-104-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/bufe-104/gallery-01.png",
           "alt": "BÜFE 104 gallery image"
         },
         {
-          "src": "assets/images/bufe-104-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/bufe-104/gallery-02.png",
           "alt": "BÜFE 104 gallery image"
         },
         {
-          "src": "assets/images/bufe-104-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/bufe-104/gallery-03.png",
           "alt": "BÜFE 104 gallery image"
         },
         {
-          "src": "assets/images/bufe-104-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/bufe-104/gallery-04.png",
           "alt": "BÜFE 104 gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/bufe-104-cover.jpeg",
+        "src": "assets/images/portfolio-active/bufe-104/hero.png",
         "poster": "",
         "loop": false
       },
@@ -451,7 +443,7 @@
       "location": "Istanbul",
       "year": "2026",
       "type": "Hospitality",
-      "coverImage": "assets/images/bufe-104-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/bufe-104/cover.png",
       "coverAlt": "BÜFE 104 rooftop cafe pavilion",
       "lead": "Rooftop Cafe Pavilion",
       "description": "A rooftop hospitality pavilion defined by its striped canopy, glazed perimeter, and light steel framing. The project turns a compact roof deck into a skyline-facing social room where shade, visibility, and brand presence are resolved through one concise architectural gesture."
@@ -472,17 +464,17 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/pd204-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/pd204/gallery-01.png",
           "alt": "PD204 gallery image"
         },
         {
-          "src": "assets/images/pd204-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/pd204/gallery-02.png",
           "alt": "PD204 gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/pd204-cover.jpeg",
+        "src": "assets/images/portfolio-active/pd204/hero.png",
         "poster": "",
         "loop": false
       },
@@ -494,7 +486,7 @@
       "location": "Istanbul",
       "year": "2026",
       "type": "Event Venue",
-      "coverImage": "assets/images/pd204-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/pd204/cover.png",
       "coverAlt": "PD204 rooftop event venue",
       "lead": "Modular Rooftop Event Venue",
       "description": "A modular venue concept organized as a layered rooftop landscape for concerts, food service, and informal gatherings. Container-like volumes, striped parasols, and timber decks build a flexible event armature that can shift seamlessly from daytime social terrace to live-performance setting."
@@ -513,33 +505,33 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/hacoona-burger-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/hacoona-burger/gallery-01.png",
           "alt": "Hacoona Burger gallery image"
         },
         {
-          "src": "assets/images/hacoona-burger-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/hacoona-burger/gallery-02.png",
           "alt": "Hacoona Burger gallery image"
         },
         {
-          "src": "assets/images/hacoona-burger-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/hacoona-burger/gallery-03.png",
           "alt": "Hacoona Burger gallery image"
         },
         {
-          "src": "assets/images/hacoona-burger-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/hacoona-burger/gallery-04.png",
           "alt": "Hacoona Burger gallery image"
         },
         {
-          "src": "assets/images/hacoona-burger-gallery-05.jpeg",
+          "src": "assets/images/portfolio-active/hacoona-burger/gallery-05.png",
           "alt": "Hacoona Burger gallery image"
         },
         {
-          "src": "assets/images/hacoona-burger-gallery-06.jpeg",
+          "src": "assets/images/portfolio-active/hacoona-burger/gallery-06.png",
           "alt": "Hacoona Burger gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/hacoona-burger-cover.jpeg",
+        "src": "assets/images/portfolio-active/hacoona-burger/hero.png",
         "poster": "",
         "loop": false
       },
@@ -551,7 +543,7 @@
       "location": "Istanbul",
       "year": "2025",
       "type": "Hospitality",
-      "coverImage": "assets/images/hacoona-burger-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/hacoona-burger/cover.png",
       "coverAlt": "Hacoona Burger interior",
       "lead": "Burger Restaurant Interior",
       "description": "A sports-inflected burger interior where saturated red, blue, and white cues meet memorabilia-style display and highly visible communal seating. The scheme translates fan culture into a commercial environment that feels energetic, legible, and instantly branded."
@@ -571,61 +563,61 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-01.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-02.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-03.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-04.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-05.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-05.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-06.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-06.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-07.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-07.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-08.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-08.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-09.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-09.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-10.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-10.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-11.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-11.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-12.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-12.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         },
         {
-          "src": "assets/images/zerosix-coffee-roastery-gallery-13.jpeg",
+          "src": "assets/images/portfolio-active/zerosix-coffee-roastery/gallery-13.png",
           "alt": "ZeroSix Coffee & Roastery gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/zerosix-coffee-roastery-cover.jpeg",
+        "src": "assets/images/portfolio-active/zerosix-coffee-roastery/hero.png",
         "poster": "",
         "loop": false
       },
@@ -637,7 +629,7 @@
       "location": "Ankara",
       "year": "2026",
       "type": "Hospitality",
-      "coverImage": "assets/images/zerosix-coffee-roastery-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/zerosix-coffee-roastery/cover.png",
       "coverAlt": "ZeroSix Coffee and Roastery interior",
       "lead": "Coffee House",
       "description": "A double-height coffee and roastery concept shaped by exposed concrete, black steel, warm timber, and sculptural light. The project uses an open stair, visible roasting identity, and deep facade transparency to turn production and hospitality into a single urban interior."
@@ -656,17 +648,17 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/yeah-chicken-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/yeah-chicken/gallery-01.png",
           "alt": "Yeah!! Chicken gallery image"
         },
         {
-          "src": "assets/images/yeah-chicken-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/yeah-chicken/gallery-02.png",
           "alt": "Yeah!! Chicken gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/yeah-chicken-cover.jpeg",
+        "src": "assets/images/portfolio-active/yeah-chicken/hero.png",
         "poster": "",
         "loop": false
       },
@@ -678,7 +670,7 @@
       "location": "Ankara",
       "year": "2025",
       "type": "Hospitality",
-      "coverImage": "assets/images/yeah-chicken-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/yeah-chicken/cover.png",
       "coverAlt": "Yeah Chicken fast-casual interior",
       "lead": "Fast-Casual Restaurant",
       "description": "A compact fast-casual concept with assertive brand cues, crisp service flow, and seating calibrated for high turnover. The interior language keeps the experience direct and memorable through bold contrast, glowing signage, and a stripped-back material palette."
@@ -697,21 +689,21 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/roma-brassiere-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/roma-brassiere/gallery-01.png",
           "alt": "Roma Brassiere gallery image"
         },
         {
-          "src": "assets/images/roma-brassiere-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/roma-brassiere/gallery-02.png",
           "alt": "Roma Brassiere gallery image"
         },
         {
-          "src": "assets/images/roma-brassiere-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/roma-brassiere/gallery-03.png",
           "alt": "Roma Brassiere gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/roma-brassiere-cover.jpeg",
+        "src": "assets/images/portfolio-active/roma-brassiere/hero.png",
         "poster": "",
         "loop": false
       },
@@ -723,7 +715,7 @@
       "location": "Istanbul",
       "year": "2026",
       "type": "Hospitality",
-      "coverImage": "assets/images/roma-brassiere-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/roma-brassiere/cover.png",
       "coverAlt": "Roma Brassiere dining interior",
       "lead": "Dining Interior",
       "description": "An intimate dining concept shaped through moody light, tactile surfaces, and sculptural furniture placement. The proposal explores how a compact room can feel ceremonial and immersive without losing operational clarity."
@@ -743,21 +735,21 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/velvet-lounge-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/velvet-lounge/gallery-01.png",
           "alt": "Velvet Lounge gallery image"
         },
         {
-          "src": "assets/images/velvet-lounge-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/velvet-lounge/gallery-02.png",
           "alt": "Velvet Lounge gallery image"
         },
         {
-          "src": "assets/images/velvet-lounge-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/velvet-lounge/gallery-03.png",
           "alt": "Velvet Lounge gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/velvet-lounge-cover.jpeg",
+        "src": "assets/images/portfolio-active/velvet-lounge/hero.png",
         "poster": "",
         "loop": false
       },
@@ -769,7 +761,7 @@
       "location": "Ankara",
       "year": "2026",
       "type": "Hospitality",
-      "coverImage": "assets/images/velvet-lounge-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/velvet-lounge/cover.png",
       "coverAlt": "Velvet Lounge interior",
       "lead": "Lounge Dining Interior",
       "description": "A lounge-led hospitality interior defined by deep-toned upholstery, reflective surfaces, and softly pooled lighting. The space is composed as an evening atmosphere where seating clusters, bar presence, and circulation remain deliberately relaxed."
@@ -788,17 +780,17 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/play-diner-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/play-diner/gallery-01.png",
           "alt": "Play Diner gallery image"
         },
         {
-          "src": "assets/images/play-diner-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/play-diner/gallery-02.png",
           "alt": "Play Diner gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/play-diner-cover.jpeg",
+        "src": "assets/images/portfolio-active/play-diner/hero.png",
         "poster": "",
         "loop": false
       },
@@ -810,7 +802,7 @@
       "location": "Istanbul",
       "year": "2025",
       "type": "Hospitality",
-      "coverImage": "assets/images/play-diner-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/play-diner/cover.png",
       "coverAlt": "Play Diner family restaurant interior",
       "lead": "Family Restaurant Interior",
       "description": "A colorful dining room with rounded forms, playful graphics, and an open, highly legible layout. The concept prioritizes movement, visibility, and an upbeat social tone suited to all-day family use."
@@ -830,29 +822,29 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/tea-house-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/tea-house/gallery-01.png",
           "alt": "Tea House gallery image"
         },
         {
-          "src": "assets/images/tea-house-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/tea-house/gallery-02.png",
           "alt": "Tea House gallery image"
         },
         {
-          "src": "assets/images/tea-house-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/tea-house/gallery-03.png",
           "alt": "Tea House gallery image"
         },
         {
-          "src": "assets/images/tea-house-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/tea-house/gallery-04.png",
           "alt": "Tea House gallery image"
         },
         {
-          "src": "assets/images/tea-house-gallery-05.jpeg",
+          "src": "assets/images/portfolio-active/tea-house/gallery-05.png",
           "alt": "Tea House gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/tea-house-cover.jpeg",
+        "src": "assets/images/portfolio-active/tea-house/hero.png",
         "poster": "",
         "loop": false
       },
@@ -864,7 +856,7 @@
       "location": "Ankara",
       "year": "2024",
       "type": "Hospitality",
-      "coverImage": "assets/images/tea-house-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/tea-house/cover.png",
       "coverAlt": "Tea House cafe interior",
       "lead": "Cafe Interior",
       "description": "A tea-house concept that pairs calm material tones with compact communal seating and a gentle rhythm of layered forms. The result is a slower, more conversational hospitality atmosphere tuned to pause rather than speed."
@@ -883,37 +875,37 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/wave-brew-bar-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/wave-brew-bar/gallery-01.png",
           "alt": "Wave Brew Bar gallery image"
         },
         {
-          "src": "assets/images/wave-brew-bar-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/wave-brew-bar/gallery-02.png",
           "alt": "Wave Brew Bar gallery image"
         },
         {
-          "src": "assets/images/wave-brew-bar-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/wave-brew-bar/gallery-03.png",
           "alt": "Wave Brew Bar gallery image"
         },
         {
-          "src": "assets/images/wave-brew-bar-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/wave-brew-bar/gallery-04.png",
           "alt": "Wave Brew Bar gallery image"
         },
         {
-          "src": "assets/images/wave-brew-bar-gallery-05.jpeg",
+          "src": "assets/images/portfolio-active/wave-brew-bar/gallery-05.png",
           "alt": "Wave Brew Bar gallery image"
         },
         {
-          "src": "assets/images/wave-brew-bar-gallery-06.jpeg",
+          "src": "assets/images/portfolio-active/wave-brew-bar/gallery-06.png",
           "alt": "Wave Brew Bar gallery image"
         },
         {
-          "src": "assets/images/wave-brew-bar-gallery-07.jpeg",
+          "src": "assets/images/portfolio-active/wave-brew-bar/gallery-07.png",
           "alt": "Wave Brew Bar gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/wave-brew-bar-cover.jpeg",
+        "src": "assets/images/portfolio-active/wave-brew-bar/hero.png",
         "poster": "",
         "loop": false
       },
@@ -925,7 +917,7 @@
       "location": "Istanbul",
       "year": "2025",
       "type": "Hospitality",
-      "coverImage": "assets/images/wave-brew-bar-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/wave-brew-bar/cover.png",
       "coverAlt": "Wave Brew Bar interior",
       "lead": "Cafe Bar Interior",
       "description": "A coffee-bar interior organized through sweeping lines, animated lighting, and a stronger counter-as-stage attitude. Curved joinery and a flowing circulation loop help the room read as both social backdrop and branded experience."
@@ -944,37 +936,37 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/vibrant-grill-gallery-01.jpeg",
+          "src": "assets/images/portfolio-active/vibrant-grill/gallery-01.png",
           "alt": "Vibrant Grill gallery image"
         },
         {
-          "src": "assets/images/vibrant-grill-gallery-02.jpeg",
+          "src": "assets/images/portfolio-active/vibrant-grill/gallery-02.png",
           "alt": "Vibrant Grill gallery image"
         },
         {
-          "src": "assets/images/vibrant-grill-gallery-03.jpeg",
+          "src": "assets/images/portfolio-active/vibrant-grill/gallery-03.png",
           "alt": "Vibrant Grill gallery image"
         },
         {
-          "src": "assets/images/vibrant-grill-gallery-04.jpeg",
+          "src": "assets/images/portfolio-active/vibrant-grill/gallery-04.png",
           "alt": "Vibrant Grill gallery image"
         },
         {
-          "src": "assets/images/vibrant-grill-gallery-05.jpeg",
+          "src": "assets/images/portfolio-active/vibrant-grill/gallery-05.png",
           "alt": "Vibrant Grill gallery image"
         },
         {
-          "src": "assets/images/vibrant-grill-gallery-06.jpeg",
+          "src": "assets/images/portfolio-active/vibrant-grill/gallery-06.png",
           "alt": "Vibrant Grill gallery image"
         },
         {
-          "src": "assets/images/vibrant-grill-gallery-07.jpeg",
+          "src": "assets/images/portfolio-active/vibrant-grill/gallery-07.png",
           "alt": "Vibrant Grill gallery image"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/vibrant-grill-cover.jpeg",
+        "src": "assets/images/portfolio-active/vibrant-grill/hero.png",
         "poster": "",
         "loop": false
       },
@@ -986,7 +978,7 @@
       "location": "Ankara",
       "year": "2026",
       "type": "Hospitality",
-      "coverImage": "assets/images/vibrant-grill-cover.jpeg",
+      "coverImage": "assets/images/portfolio-active/vibrant-grill/cover.png",
       "coverAlt": "Vibrant Grill restaurant interior",
       "lead": "Restaurant Interior",
       "description": "A graphic restaurant concept built around saturated color, layered banquette seating, and a high-energy front-of-house sequence. The project treats the dining room as a branded scene, using pattern and contrast to keep the space active from entry to table."
@@ -1000,20 +992,28 @@
       "tags": [],
       "gallery": [
         {
-          "src": "assets/images/burger-gallery-01.png",
+          "src": "assets/images/portfolio-active/burger-restaurant/gallery-01.jpeg",
           "alt": "Burger Restaurant interior view one"
         },
         {
-          "src": "assets/images/burger-gallery-02.png",
+          "src": "assets/images/portfolio-active/burger-restaurant/gallery-02.jpeg",
           "alt": "Burger Restaurant interior view two"
         },
         {
-          "src": "assets/images/burger-gallery-03.png",
+          "src": "assets/images/portfolio-active/burger-restaurant/gallery-03.jpeg",
           "alt": "Burger Restaurant interior view three"
         },
         {
-          "src": "assets/images/burger-gallery-04.jpg",
+          "src": "assets/images/portfolio-active/burger-restaurant/gallery-04.jpeg",
           "alt": "Burger Restaurant interior view four"
+        },
+        {
+          "src": "assets/images/portfolio-active/burger-restaurant/gallery-05.jpeg",
+          "alt": "Burger Restaurant gallery image 05"
+        },
+        {
+          "src": "assets/images/portfolio-active/burger-restaurant/gallery-06.jpeg",
+          "alt": "Burger Restaurant gallery image 06"
         }
       ],
       "hero": {
@@ -1030,7 +1030,7 @@
       "location": "Besiktas",
       "year": "2024",
       "type": "Hospitality",
-      "coverImage": "assets/images/burger-cover.jpg",
+      "coverImage": "assets/images/portfolio-active/burger-restaurant/cover.jpeg",
       "coverAlt": "Burger Restaurant",
       "lead": "",
       "description": ""
@@ -1044,15 +1044,15 @@
       "tags": [],
       "gallery": [
         {
-          "src": "assets/images/country-gallery-01.png",
+          "src": "assets/images/portfolio-active/country-house/gallery-01.png",
           "alt": "Country House interior corner"
         },
         {
-          "src": "assets/images/country-gallery-02.png",
+          "src": "assets/images/portfolio-active/country-house/gallery-02.png",
           "alt": "Country House bedroom"
         },
         {
-          "src": "assets/images/country-gallery-03.png",
+          "src": "assets/images/portfolio-active/country-house/gallery-03.png",
           "alt": "Country House living area"
         }
       ],
@@ -1070,7 +1070,7 @@
       "location": "Mugla",
       "year": "2023",
       "type": "Residential",
-      "coverImage": "assets/images/country-cover.png",
+      "coverImage": "assets/images/portfolio-active/country-house/cover.png",
       "coverAlt": "Country House",
       "lead": "",
       "description": ""
@@ -1089,19 +1089,19 @@
       ],
       "gallery": [
         {
-          "src": "assets/images/nevizade-seating.png",
+          "src": "assets/images/portfolio-active/nevizade-ocakbasi/gallery-01.png",
           "alt": "Nevizade seating area"
         },
         {
-          "src": "assets/images/nevizade-detail.png",
+          "src": "assets/images/portfolio-active/nevizade-ocakbasi/gallery-02.png",
           "alt": "Nevizade interior detail"
         },
         {
-          "src": "assets/images/nevizade-bar.png",
+          "src": "assets/images/portfolio-active/nevizade-ocakbasi/gallery-03.png",
           "alt": "Nevizade bar"
         },
         {
-          "src": "assets/images/nevizade-closeup.png",
+          "src": "assets/images/portfolio-active/nevizade-ocakbasi/gallery-04.png",
           "alt": "Nevizade close up"
         }
       ],
@@ -1119,7 +1119,7 @@
       "location": "Istanbul",
       "year": "2026",
       "type": "Hospitality",
-      "coverImage": "assets/images/nevizade-cover.png",
+      "coverImage": "assets/images/portfolio-active/nevizade-ocakbasi/cover.png",
       "coverAlt": "Nevizade Ocakbasi",
       "lead": "A Modern Reflection of a Traditional Soul in Istanbul.",
       "description": "The \"Aslanim Ocakbasi\" project reimagines the traditional Turkish ocakbasi culture with the elegant details of modern interior architecture. Designed to offer guests not just a dining area but a holistic spatial experience, the project spans a total of 400 m2 across 3 floors. Through the natural texture of materials, tailored lighting scenarios, and site-specific architectural details, we have curated a warm, intimate, and highly inviting atmosphere."
@@ -1133,17 +1133,29 @@
       "tags": [],
       "gallery": [
         {
-          "src": "assets/images/office-gallery-01.png",
+          "src": "assets/images/portfolio-active/office/gallery-01.png",
           "alt": "Office interior view one"
         },
         {
-          "src": "assets/images/office-gallery-02.png",
+          "src": "assets/images/portfolio-active/office/gallery-02.png",
           "alt": "Office interior view two"
+        },
+        {
+          "src": "assets/images/portfolio-active/office/gallery-03.png",
+          "alt": "Office gallery image 03"
+        },
+        {
+          "src": "assets/images/portfolio-active/office/gallery-04.png",
+          "alt": "Office gallery image 04"
+        },
+        {
+          "src": "assets/images/portfolio-active/office/gallery-05.png",
+          "alt": "Office gallery image 05"
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/images/office-cover.png",
+        "src": "assets/images/portfolio-active/office/hero.png",
         "poster": "",
         "loop": false
       },
@@ -1155,7 +1167,7 @@
       "location": "Atasehir",
       "year": "2025",
       "type": "Office",
-      "coverImage": "assets/images/office-cover.png",
+      "coverImage": "assets/images/portfolio-active/office/cover.png",
       "coverAlt": "Office",
       "lead": "",
       "description": ""
