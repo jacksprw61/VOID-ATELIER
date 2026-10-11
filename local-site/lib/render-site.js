@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const GENERATED_BANNER = '<!-- Auto-generated from data/site-content.json. Edit content from /admin. -->';
-const DEFAULT_STYLESHEET = 'assets/styles.css?v=site-20260422-18';
+const DEFAULT_STYLESHEET = 'assets/styles.css?v=site-20260422-17';
 const DEFAULT_SCRIPT = 'assets/site.js?v=site-20260422-3';
 const CATEGORY_ORDER = ['commercial', 'residential'];
 
